@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.4.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "33bd7ce23c680c7d",
+  "machine": {
+    "os": "Linux 6.18.58.1-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700",
+    "cores": 24
+  },
+  "started": "2026-11-30T17:03:07Z",
+  "recorded": "2026-11-30T18:45:11Z",
+  "busy_seconds": 6124,
+  "modules_compiled": 2139,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cPWgUQRTH3+xt7taQ3K0x6IlgNn5FRUgQhIjijZLCIuA1NjYG7P0oxMKPjKeksPE6BVHO1kbFQlDUjY2FCFqJxJgTrLQwEPKBuWSdnd1cdpP7yGniB/f/wX7Pvp2Z9+a9nbfHEYEloy2rNFOtWegcd1fCf1RPmqzlb8Ru/8EBVlW9iclK6RVLGN5GqLW+lIroJfYAAAAAAAAAAAAAAAAAAAAAAACEMf/Vil2NyLrpWh22HID/3J4Z1AEAAAAAAACoB4zqRSr9jt1CDwJQZwgyfzlrspJZUgCWClfBr0cjEYxvZiiuCe+gZaH1uyGxQ5XS5sMoKxMxufkuvqFs5DRqCMTg77KlAX0AAAAAAABA3RCjKadIm8jL9XRKXblA3XPTvTfO8XOM0ZWMKeeYwmkjslOOs0/OG927avrhy16L4u6E84Q26aSmR2Zm/Uc3U7YgN7PzlZmUS3+iztRhzzhOwRne44x9C067T89r6el3yrUXJ+Yxr4D48KC66IkNtrd3a/IAZTmn6FeTJwdJdxVCvbTWmM8G0HrKd0SIPkYovs1+SO3nL5WY6ZdlbWBfy6pmuDmJjJAip9ar0w+exU8lLLo5IE91WTq3SqQMDLEoUW8symtUwxjV3BbdI/6602teKM+X9Y5am11D78urg0G6elGVNA8bpA/2yVESa4SvCBoA/1I6WyoqfVqJd117YUv3YR/IGIMHtQwrPN+kD5wdf58gsTOyVem24ER8LXO5RBfJ8NWui0rV0y33cqCGgi/NXH7nD46if6Dfp1bQIcaWVdpKJf+KGupR65bk9bc07fvGx2NDMyPnnIITJGEoS+IlpWmaGapuMmAAfE0rXXZtSFNXhbI93+z2s7gdN3LSczJD09UF1h+S3CNW61F6uYoaG6p8VxDj4UPKTZlzbtZMhoedDAMzIXFxb8O6m85sPBx98iq7Ln//xsFhZfvFtvCIL1rldkXGa7GWdj96JEk0L6xRl808PynbbTS1Nori4MmxQ16PEJXrU05c9siuvDuOk+3ec3f8eD07dPvT0WaamFNLivJzu6rjRt33D6JHF4OypCZjibtHrFrGpdjs62jUScFRAwCqkOmzDHrJ2PaB8Q7lwUSakssd+PKRGoTcCR40VSrZXfs7izjUmSYuTvLey/3aMUuYOZZUTt12/bpwPr/4MS29fOuiG1kJp295LWZulCz/Tjbr1ZKHw3h6gej/AkE/Ae3peUyLVQAA",
+  "olean_digest": "f87a6720c9775dd1b73dd157bd158e6db9210597452f40dfc79d55588856434d",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}

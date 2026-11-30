@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.3.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "aa664760a71d1a10",
+  "machine": {
+    "os": "Linux 6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+    "cores": 8
+  },
+  "started": "2026-11-30T17:59:41Z",
+  "recorded": "2026-11-30T19:20:28Z",
+  "busy_seconds": 4847,
+  "modules_compiled": 1976,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cO2gUQRjHv31o1phcVjnCqUU2PkAtNI1BUXKjpBKLs7CxMWAhgmgQJIXRjDFEsUphYaHhLC2tLBSywTIIsbII6gmC4gOVEBPM3Y0zu/fae+VOT4ze/1fczs57v/nm+25mhyUC1dHyQb2hFdvE8tU7/kXFEFdNhYn6Y9noBsJ6ZcNFrKuU2ZEd0kjXDq87M2qbVeu1/Av3fs1aemLmxGlCywAAAAAAAAAAAAAAAAAAAAAA/wtcq5SSfTXq5G57ilLysHzQLn3JW8rmFXOsbfiTjhmyZ6aOIQegFuxV1BcNwwEAAAAAAABoBqyVs1Q7x+5AggA0GS7Z9q/ummCXFKwGmOf8+nXihf7NLufXijSWey7RCeSyAtuIQY9pPw9tqeg5rTocMfi7bF8DGQAAAAAAANA0tNCSkJApl4AbbZ6Q4eWolzJM+7Prymfi1JCm0fVR9SUULrqI3KgQB+W6UZWt6+DLAYdCasF5Wl8U0eXXqbTwaaeJpLxkb4VBi/J3pKPJhsNNCZEUL/eJ+Y+Fy+5Bb5SmlGAef6F4d374/AxxIVbcg3LTW2b90JyI0gRjtPaDzSLT1BZSZc+xzux6XR1y3ESJMwbx1HqK7pl+SN2Xh8us9CvSWRoVDwULf08dOtvlUGTcIOpxwsxx5KPYoUAZK7CR0Sq72WrldhYmyjVslEZZ3wxKkPuA2MyF3OPlmfXvOtuVop9OHNd2Ej29efdKj038zuxRK3Z7euBiC7W8wpmqQgVgb8vLg1d7tRLquTXlSvPh9o1mdC2+1Ry/tPCig/huY4cXl5RT3985YuSdax2k3JArMtZG2StyNSp/JNd0VHJBAme1WamkiP6yTGo5g3v1N+W+1CCDmFZGvMQVNJI/tfmX06/+AqlknMaj+bnU6yGRFIV0+D1hZWvTdTvQ3UiB+rpdYbqhdEj3UqVG2Szz2Sx6ovW5ISsRpe+frxqfYpPvRLs2Eqi5n28wazyVnSieXPmAXbM4qsECU4SPZZ6dcW8+8fbSWZyZWJbXgs7z3dB0XyJVGiOmm2S+V/M44nsqvuvHTHru3qsTFvVKBVZ/MmqbZ3IkWzru16fzfFtmjL7+xlwGADQL+oBjKSPpjC9s8ywYj1Gk0Y4vYdRRyWThTVu1nPvr/ygjP7I3RoyfZ8eujegnHW7HtYhn1F1l17l4M/VjWVr5cElBrYwjdfwn1pSX5E5QEDznANN+L1nQb8WKqv4n4PQTCHSoUItVAAA=",
+  "olean_digest": "43e7cd1a3bd1938dc99457e9885afad83e44350dffb72385222182661be049f0",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}

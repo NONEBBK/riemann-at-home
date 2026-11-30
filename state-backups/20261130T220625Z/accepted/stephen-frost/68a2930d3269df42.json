@@ -1,0 +1,26 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.3.0",
+  "proof": "300k",
+  "source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "build_folder": "/opt/riemann-at-home/grh",
+  "build_id": "68a2930d3269df42",
+  "machine": {
+    "os": "Linux 7.0.0-44-generic",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+    "cores": 16
+  },
+  "started": "2026-11-30T21:12:36Z",
+  "recorded": "2026-11-30T22:03:04Z",
+  "busy_seconds": 3028,
+  "modules_compiled": 708,
+  "bitmap_b64": "H4sIAAAAAAAC//v/HwZ+/0cD9b/+//uPF9T/vyl34H/+9ff//9mrnPjH7Stz8P7L7yCZ80DJudvbD/x/9z1gCjsAiRg2OWUAAAA=",
+  "olean_digest": "960d27ac4d2588a7d573cdd46c382c6a9f734d32bdcb6d61b2c7151500dbd916",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "display_name": "Stephen Frost"
+}

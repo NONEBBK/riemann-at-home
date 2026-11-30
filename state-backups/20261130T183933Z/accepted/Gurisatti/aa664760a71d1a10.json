@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.3.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "aa664760a71d1a10",
+  "machine": {
+    "os": "Linux 6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+    "cores": 8
+  },
+  "started": "2026-11-30T17:59:41Z",
+  "recorded": "2026-11-30T18:19:56Z",
+  "busy_seconds": 1215,
+  "modules_compiled": 905,
+  "bitmap_b64": "H4sIAAAAAAAC/+3cMUgbURgH8O9drvG1qDloh4BDz0mh0E2JKZjXWSi320Ho2EHBQQfBVxFx1KmbInQtFJycvKmLCDqLNS2Fji0V0Yj1+S650LvUJBe9mDT+fxCSCy937957933vHuGIIDKjQ0+CoWsBAAAAAAAAAAAAAAAAANqU1a4VW0zoupkGegjgv76SAQAAAAAAOhWvX8REKwFALLBKCu2T/LzReF1+s4MbFSNWFn9iV5Zi1TKmtd/bh7buhNCFmRAAAAAAwP3RRfRxVc2X7wPzXVZ6/Jm/lfHfxa56PcMYvVuwSJBUT4nckflNfQcod5fOvzT0x5d+m3q9A70xTlVuelk+73EyVmH9IdHKYkFtz16+mFPyx+wJ0UC3QU7qnnWHu3WkLtThkDp+G/x6is6UUqk0mW54efv2t28yWrGxVrQGj3Gh/u95ytBTdFZCDVkuZYrim+W19ssJwhpfBVt8v/5ZRLJOjzFXhw93dIEHR7BMkeRGqOO9sKNfyX924Ecbs+a4Ne3isQLVEtGi1G3GW/IO2v2sp6mpINZrtznM6sfin44PCkczOoDufFOnKvtTx0z1u3YKMcLjIh0aq1Hqw3h5UA624kKMI0CyppT94LWLX7zfob2E/PyE07DujrzulslclH3k3z82UxuNTQJkwv/wS+UIAKCOCZuTYGQnT0rBQzrxJ758ooGdrAU3umuVzNwkBTwQenb1SnjR/JGO0rYfpqU3B5N/vg5kR6oHf1ExEyydMSODePU52WWpliKct5yb5aDWknQFbYS1Z4tVAAA=",
+  "olean_digest": "689129900a11332043ec2cfbc862f23a49299d0c11258bbe5c48ca07fe55cab3",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}
